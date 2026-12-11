@@ -2,11 +2,6 @@
  * Sitenin TÜM metinleri burada. Her metnin İngilizce (en) ve Türkçe (tr) hali var.
  * All site copy lives here, in English (en) and Turkish (tr).
  */
-import gizemPhoto from "@/assets/gizem-tezel-temel.png.asset.json";
-import nurbanuPhoto from "@/assets/nurbanu-demirturk-portre.jpg.asset.json";
-import logoAsset from "@/assets/ng-logo.png.asset.json";
-import labPhoto from "@/assets/lab-ar-ge-cosmetic.png.asset.json";
-
 export type L = { en: string; tr: string };
 const b = (en: string, tr: string): L => ({ en, tr });
 
@@ -22,8 +17,8 @@ export const site = {
     "Güven ve kanıta dayalı, sağlık ve bakım için bilim odaklı çözümler.",
   ),
   formEmail: "ngpharmacareinfo@gmail.com",
-  logo: logoAsset.url,
-  heroImage: labPhoto.url,
+  logo: "/images/ng-logo.png",
+  heroImage: "/images/lab-ar-ge-cosmetic.png",
   legalName: "NG Pharma Care Ar-Ge İlaç Kozmetik Eğitim Danışmanlık A.Ş.",
   contact: {
     email: "ngpharmacareinfo@gmail.com",
@@ -137,7 +132,7 @@ export const site = {
       {
         name: "Dr. Ecz. Nurbanu Demirtürk",
         role: b("Co-Founder", "Kurucu Ortak"),
-        photo: nurbanuPhoto.url,
+        photo: "/images/nurbanu-demirturk-portre.jpg",
         bio: [
           b(
             "Dr. Nurbanu Demirtürk graduated from the Faculty of Pharmacy at Hacettepe University in 2018 and from the Faculty of Business at Anadolu University in 2022. She completed her PhD in 2024 in the Department of Pharmaceutical Technology at the Institute of Health Sciences, Hacettepe University. For her doctoral thesis she developed actively targeted, multi-drug loaded nanoparticle carrier systems aimed at overcoming drug resistance in the treatment of non-Hodgkin lymphoma, and evaluated the efficacy and safety of these systems in vitro and in vivo. During her doctoral studies she spent about seven months as a guest researcher at the University of Geneva in Switzerland under the TÜBİTAK 2214-A Fellowship for Doctoral Research Abroad. She is currently a postdoctoral researcher in the Department of Pharmaceutical Technology at the Faculty of Pharmacy of Hacettepe University.",
@@ -160,7 +155,7 @@ export const site = {
       {
         name: "Dr. Ecz. Gizem Tezel Temel",
         role: b("Co-Founder", "Kurucu Ortak"),
-        photo: gizemPhoto.url,
+        photo: "/images/gizem-tezel-temel.jpg",
         bio: [
           b(
             "Dr. Gizem Tezel Temel graduated from the Faculty of Pharmacy at Hacettepe University in 2018 and completed her PhD in 2024 in the Department of Pharmaceutical Technology at the Institute of Health Sciences, Hacettepe University. Her doctoral thesis focused on the design, optimization and evaluation of memantine-loaded nanosystems for the treatment of neurodegenerative diseases.",
